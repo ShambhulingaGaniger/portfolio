@@ -1,0 +1,2 @@
+leetccode:https://leetcode.com/u/shambhulingaganager/
+Smart attdence using face recognisation :https://github.com/Akshaygb/MiniPRO

@@ -1,0 +1,77 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg: #02040a;
+  --color-surface: #07111e;
+  --color-primary: #46fae4;
+  --color-accent: #8fefff;
+  --color-muted: #8aa0b4;
+  --color-text: #e6fbff;
+  --color-white: #0b1524;
+  --color-border: #164e63;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--color-bg);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 12% 12%, rgba(70, 250, 228, 0.16), transparent 28rem),
+    radial-gradient(circle at 86% 8%, rgba(14, 116, 144, 0.18), transparent 30rem),
+    linear-gradient(135deg, #02040a 0%, #04131c 45%, #02040a 100%);
+  color: var(--color-text);
+  font-family: "DM Sans", sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a,
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: var(--color-accent);
+  color: #02040a;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-accent);
+  border-radius: 99px;
+}
+
+.section-divider {
+  background-image: linear-gradient(
+    90deg,
+    transparent,
+    rgba(70, 250, 228, 0.36) 12%,
+    rgba(143, 239, 255, 0.28) 50%,
+    rgba(70, 250, 228, 0.36) 88%,
+    transparent
+  );
+  height: 1px;
+}
